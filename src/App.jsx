@@ -35,7 +35,7 @@ const handleLogout = async () => {
 
     {user ? 
       <a onClick={() => {signOut(auth); setMenuOpen(false)}}>Logout</a> : 
-      <a href="#login" onClick={() => setMenuOpen(false)}>Login</a>
+      <a href="#portfolio" onClick={() => setMenuOpen(false)}>Login</a>
     }
         </div>
 
@@ -54,7 +54,7 @@ const handleLogout = async () => {
           <a href="#contact" onClick={()=>setMenuOpen(false)}>Contact</a>
           {user ? 
       <a onClick={() => {signOut(auth); setMenuOpen(false)}}>Logout</a> : 
-      <a href="#login" onClick={() => setMenuOpen(false)}>Login</a>
+      <a href="#portfolio" onClick={() => setMenuOpen(false)}>Login</a>
     }
         </div>
       )}
