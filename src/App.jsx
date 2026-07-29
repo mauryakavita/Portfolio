@@ -1,7 +1,6 @@
-
-
 import {motion} from 'framer-motion'
 import { useState, useEffect } from 'react';
+
 
 
 import './App.css'
@@ -10,6 +9,7 @@ export default function App() {
 
   const [menuOpen, setMenuOpen] = useState(false)
 const [user, setUser] = useState(null);
+
 
 
 
@@ -146,16 +146,38 @@ Responsive UI. Solved 170+ DSA problems on LeetCode and CodeChef
         <motion.h3 whileHover={{ y: -5 }}>Hire Me</motion.h3>
 
 <div>
-    <a className='link' href="mailto:kvltmaurya@gmail.com">kvltmaurya@gmail.com</a>
+    <a
+      className='link'
+      href="mailto:kvltmaurya@gmail.com"
+      onClick={(e) => { e.preventDefault(); e.stopPropagation(); window.location.href = 'mailto:kvltmaurya@gmail.com'; }}
+    >
+      kvltmaurya@gmail.com
+    </a>
        
        </div>
        
        
         <div>
-          <a className='link' href="https://github.com/mauryakavita" target="_blank" rel="noopener noreferrer">GitHub Profile Link</a>
+          <a
+            className='link'
+            href="https://github.com/mauryakavita"
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={(e) => { e.preventDefault(); e.stopPropagation(); window.open('https://github.com/mauryakavita', '_blank', 'noopener,noreferrer'); }}
+          >
+            GitHub Profile Link
+          </a>
          </div>
          <div>
-<a className='link' href="https://linkedin.com/in/kavita-maurya-b951a9354" target="_blank" rel="noopener noreferrer">LinkedIn Profile Link</a>
+<a
+  className='link'
+  href="https://linkedin.com/in/kavita-maurya-b951a9354"
+  target="_blank"
+  rel="noopener noreferrer"
+  onClick={(e) => { e.preventDefault(); e.stopPropagation(); window.open('https://linkedin.com/in/kavita-maurya-b951a9354', '_blank', 'noopener,noreferrer'); }}
+>
+  LinkedIn Profile Link
+</a>
       
         </div>
         <p className="subtitle">I reply within 24 hours</p>
