@@ -3,7 +3,7 @@
 This is my personal portfolio website. It showcases my projects, skills, and contact details.
 
 ## 🚀 Live Demo
-[Vercel Link](https://portfolio-dwmx75uz1-kavita5.vercel.app/#login)
+[Vercel Link](https://portfolio-dwmx75uz1-kavita5.vercel.app)
 
 
 ## 🛠️ Tech Stack
