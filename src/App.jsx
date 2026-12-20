@@ -101,9 +101,8 @@ const handleLogout = async () => {
             <img src="gate.jpeg"alt="Project 1"/>
             <div className="portfolio-info">
               <h4>GATE MATE AI</h4>
-              <p>React.js, Node.js, Firebase, Groq API, Llama 3 Vision, TailwindCSS </p>
-           <a className='link'  href="https://agent-6a63b5e276285672664b6388--gatemateai.netlify.app/" target="_blank" rel="noopener noreferrer">
-          Live Link
+              <p>React.js, Node.js, Firebase, Groq API, Llama 3 Vision, TailwindCSS </p><a classname='link' href="https://github.com/mauryakavita/GATE-MATE-AI/" target="_blank" rel="noopener noreferrer">
+          Github Link
         </a>
 
             </div>
